@@ -1,0 +1,8 @@
+{
+  "name": "MentBro IA - Tu Bro de Salud Mental",
+  "description": "Tu compañero de salud mental con lenguaje cercano. Terapia para autismo, ansiedad, parejas, empresas y más. Incluye tests y chat IA.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
